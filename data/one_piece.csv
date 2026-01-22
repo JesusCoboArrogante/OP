@@ -1,0 +1,51 @@
+id,nombre,fruta,haki,vivo,activo,createUp,updateUp,tipo,recompensa,rango,tripulacion
+1,Monkey D. Luffy,True,True,True,True,2023-11-10,2023-11-10,Pirata,3000000000.0,,Sombrero de Paja
+2,Roronoa Zoro,False,True,True,True,2023-11-10,2023-11-10,Pirata,1111000000.0,,Sombrero de Paja
+3,Nami,False,False,True,True,2023-11-10,2023-11-10,Pirata,366000000.0,,Sombrero de Paja
+4,Usopp,False,True,True,True,2023-11-10,2023-11-10,Pirata,500000000.0,,Sombrero de Paja
+5,Vinsmoke Sanji,False,True,True,True,2023-11-10,2023-11-10,Pirata,1032000000.0,,Sombrero de Paja
+6,Tony Tony Chopper,True,False,True,True,2023-11-10,2023-11-10,Pirata,1000.0,,Sombrero de Paja
+7,Nico Robin,True,True,True,True,2023-11-10,2023-11-10,Pirata,930000000.0,,Sombrero de Paja
+8,Franky,False,False,True,True,2023-11-10,2023-11-10,Pirata,394000000.0,,Sombrero de Paja
+9,Brook,True,False,True,True,2023-11-10,2023-11-10,Pirata,383000000.0,,Sombrero de Paja
+10,Jinbe,False,True,True,True,2023-11-10,2023-11-10,Pirata,1100000000.0,,Sombrero de Paja
+11,Sakazuki (Akainu),True,True,True,True,2023-11-10,2023-11-10,Marine,0.0,ALMIRANTE_DE_LA_FLOTA,
+12,Kuzan (Aokiji),True,True,True,False,2023-11-10,2023-11-10,Marine,0.0,ALMIRANTE,
+13,Borsalino (Kizaru),True,True,True,True,2023-11-10,2023-11-10,Marine,0.0,ALMIRANTE,
+14,Issho (Fujitora),True,True,True,True,2023-11-10,2023-11-10,Marine,0.0,ALMIRANTE,
+15,Aramaki (Ryokugyu),True,True,True,True,2023-11-10,2023-11-10,Marine,0.0,ALMIRANTE,
+16,Monkey D. Garp,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+17,Sengoku,True,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+18,Smoker,True,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+19,Tsuru,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+20,Hina,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,CONTRAALMIRANTE,
+21,Coby,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,CAPITAN,
+22,Helmeppo,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,CAPITAN,
+23,Fullbody,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,COMANDANTE,
+24,Jango,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,COMANDANTE,
+25,Tashigi,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,CAPITAN_DE_CORBETA,
+26,Brandnew,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,COMODORO,
+27,Trafalgar D. Water Law,True,True,True,True,2023-11-10,2023-11-10,Pirata,3000000000.0,,Corazón
+28,Eustass Kid,True,True,True,True,2023-11-10,2023-11-10,Pirata,3000000000.0,,Kid
+29,Killer,False,True,True,True,2023-11-10,2023-11-10,Pirata,490000000.0,,Kid
+30,Shanks,False,True,True,True,2023-11-10,2023-11-10,Pirata,4048900000.0,,Pelirrojo
+31,Benn Beckman,False,True,True,True,2023-11-10,2023-10-10,Pirata,0.0,,Pelirrojo
+32,Buggy,True,True,True,True,2023-11-10,2023-11-10,Pirata,3189000000.0,,Cross Guild
+33,Dracule Mihawk,False,True,True,True,2023-11-10,2023-11-10,Pirata,3590000000.0,,Cross Guild
+34,Sentomaru,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,CAPITAN_DE_CORBETA,
+35,Momonga,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+36,Onigumo,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+37,Dalmatian,True,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+38,Doberman,False,True,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+39,Strawberry,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,CONTRAALMIRANTE,
+40,Yamakaji,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,CONTRAALMIRANTE,
+41,Grus,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+42,Prince Grus,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,CONTRAALMIRANTE,
+43,Koby (Pre-timeskip),False,False,True,False,2023-11-10,2023-11-10,Marine,0.0,MARINERO_DE_PRIMERA,
+44,Helmeppo (Pre-timeskip),False,False,True,False,2023-11-10,2023-11-10,Marine,0.0,MARINERO,
+45,Tashigi (Pre-timeskip),False,False,True,False,2023-11-10,2023-11-10,Marine,0.0,TENIENTE,
+46,Vicealmirante Random A,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,VICEALMIRANTE,
+47,Comandante Random B,False,False,True,True,2023-11-10,2023-11-10,Marine,0.0,COMANDANTE,
+48,Charlotte Katakuri,True,True,True,True,2023-11-10,2023-11-10,Pirata,1057000000.0,,Big Mom
+49,King,True,True,True,True,2023-11-10,2023-11-10,Pirata,1390000000.0,,Bestias
+50,Queen,True,True,True,True,2023-11-10,2023-11-10,Pirata,1320000000.0,,Bestias
