@@ -28,6 +28,8 @@ public class ServiceImpl implements Service {
                 .build();
     }
 
+
+
     @Override
     public List<Persona> findAll() {
         logger.info("Buscando personaje en el servicio");
@@ -54,7 +56,7 @@ public class ServiceImpl implements Service {
 
     @Override
     public Persona save(Persona persona) throws PersonajeException.ValidationException {
-        logger.info("Guardando personaje en el servicio0");
+        logger.info("Guardando personaje en el servicio");
         PersonajeValidador.validate(persona);
         Persona saved = repository.save(persona);
         personaCache.put(saved.getId(),saved);

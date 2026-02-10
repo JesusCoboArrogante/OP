@@ -1,22 +1,19 @@
 package org.example.onepiece.models;
 
-import lombok.Data;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 import lombok.experimental.SuperBuilder;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 @Getter
 @Setter
-@SuperBuilder
 @NoArgsConstructor
+@AllArgsConstructor
+@SuperBuilder
 @Data
-public abstract class Persona {
 
-    public void getRecompensa(int i, int i1) {
-    }
+public abstract class Persona {
 
 
 
@@ -24,16 +21,16 @@ public abstract class Persona {
 
     public static final int NEW_PERSONAJE_ID = -1;
 
-    protected int id;
-    protected String nombre;
-    protected boolean fruta;
-    protected boolean haki;
-    protected boolean activo;
-    protected boolean vivo;
-    protected LocalDate createUp;
-    protected LocalDate updateUp;
-    protected Tipo tipo;
-    protected int recompensa;
+    private int id;
+    private String nombre;
+    private boolean fruta;
+    private boolean haki;
+    private boolean activo;
+    private boolean vivo;
+    private LocalDateTime createUp;
+    private LocalDateTime updateUp;
+    private Tipo tipo;
+    private Long recompensa;
 
     public abstract void reclamar();
 }

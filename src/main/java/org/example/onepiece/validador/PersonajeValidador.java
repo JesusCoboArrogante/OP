@@ -10,7 +10,7 @@ public class PersonajeValidador {
 
     public static void validate (Persona persona ) throws PersonajeException.ValidationException {
         if (persona == null){
-            throw new PersonajeException.ValidationException("Pirata o Marine no puede ser nulos");
+            throw new PersonajeException.ValidationException("Pirata o Marine no puede tener el nombre en null");
         }
 
         if (persona.getNombre() == null  || persona.getNombre().isBlank()){
@@ -22,7 +22,7 @@ public class PersonajeValidador {
         }
 
         if (persona.isActivo() && !persona.isVivo()){
-                throw  new PersonajeException.ValidationException("El pirata si esta en activo debe de estar vivo");
+                throw  new PersonajeException.ValidationException("El pirata o el Marine si esta en activo debe de estar vivo");
         }
 
 

@@ -1,10 +1,14 @@
 package org.example.onepiece.models;
 
-import lombok.NoArgsConstructor;
+import lombok.*;
 import lombok.experimental.SuperBuilder;
 
-@SuperBuilder
+@Getter
+@Setter
 @NoArgsConstructor
+@AllArgsConstructor
+@SuperBuilder
+@ToString(callSuper = true)
 public abstract class Pirate extends Persona {
-    public String tripulacion;
+    private String tripulacion;
 }

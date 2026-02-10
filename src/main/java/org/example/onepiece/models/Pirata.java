@@ -7,25 +7,25 @@ import lombok.experimental.SuperBuilder;
 import org.example.onepiece.dao.PersonajeEntity;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 
-@Data
 @SuperBuilder
 public class Pirata extends Pirate {
 
 
-    public Pirata(int id,String nombre, boolean fruta, boolean haki, boolean activo, boolean vivo, LocalDate createUp, LocalDate updateUp, Tipo tipo, int recompensa, String tripulacion) {
-        this.id = id;
-        this.nombre = nombre;
-        this.fruta = fruta;
-        this.haki = haki;
-        this.activo = activo;
-        this.vivo = vivo;
-        this.createUp = createUp;
-        this.updateUp = updateUp;
-        this.tipo = tipo;
-        this.recompensa = recompensa;
-        this.tripulacion = tripulacion;
+    public Pirata(int id, String nombre, boolean fruta, boolean haki, boolean activo, boolean vivo, LocalDateTime createUp, LocalDateTime updateUp, Tipo tipo, Long recompensa, String tripulacion) {
+        this.setId(id);
+        this.setNombre(nombre);
+        this.setFruta(fruta);
+        this.setHaki(haki);
+        this.setActivo(activo);
+        this.setVivo(vivo);
+        this.setCreateUp(createUp);
+        this.setUpdateUp(updateUp);
+        this.setTipo(tipo);
+        this.setRecompensa(recompensa);
+        this.setTripulacion(tripulacion);
     }
 
 
@@ -39,7 +39,7 @@ public class Pirata extends Pirate {
 
     @Override
     public void reclamar() {
-        System.out.println("Envia la cabeza del "+ Tipo.PIRATA + " "+ this.nombre + " a la " + Tipo.MARINE + " por " + this.recompensa);
+        System.out.println("Envia la cabeza del "+ Tipo.PIRATA + " "+ this.getNombre() + " a la " + Tipo.MARINE + " por " + this.getRecompensa());
     }
 
 }

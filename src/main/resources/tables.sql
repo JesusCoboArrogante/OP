@@ -1,3 +1,4 @@
+
 CREATE TABLE IF NOT EXISTS persona(
     id INT  PRIMARY KEY AUTO_INCREMENT,
     nombre VARCHAR(255) NOT NULL,
@@ -8,7 +9,7 @@ CREATE TABLE IF NOT EXISTS persona(
     createUp DATE,
     updateUp DATE,
     tipo VARCHAR(20),
-    recompensa DOUBLE,
+    recompensa BIGINT,
     tripulacion VARCHAR(255),
     rango VARCHAR(50)
 )

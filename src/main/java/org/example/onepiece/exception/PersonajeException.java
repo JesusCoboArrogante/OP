@@ -3,6 +3,8 @@ package org.example.onepiece.exception;
 public sealed class PersonajeException extends Exception
     permits PersonajeException.NotFoundException, PersonajeException.StorageException, PersonajeException.ValidationException
 {
+    public static Object ValidationException;
+
     public PersonajeException(String mensaje){
         super(mensaje);
     }

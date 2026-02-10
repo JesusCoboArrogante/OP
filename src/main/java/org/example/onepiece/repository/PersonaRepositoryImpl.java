@@ -7,6 +7,9 @@ import org.example.onepiece.models.Persona;
 import org.example.onepiece.models.Pirata;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Optional;
 
@@ -23,9 +26,8 @@ public class PersonaRepositoryImpl implements PersonaRepository{
     @Override
     public List<Persona> findALL() {
         logger.info("Buscando los personajes");
-        return personajeDao.findAll().stream()
-                .map(PersonajeMapper::fromEntity)
-                .toList();
+        return  personajeDao.findAll().stream().map(PersonajeMapper::fromEntity).toList();
+
     }
 
     @Override
@@ -36,6 +38,9 @@ public class PersonaRepositoryImpl implements PersonaRepository{
 
     @Override
     public Persona save(Persona persona) {
+        var fecha = LocalDateTime.now();
+        persona.setCreateUp(fecha);
+        persona.setUpdateUp(fecha);
         PersonajeEntity entityToSave = PersonajeMapper.toEntity(persona);
         entityToSave.setId(Persona.NEW_PERSONAJE_ID);
         logger.info("guardar personaje: " + entityToSave);
@@ -48,7 +53,10 @@ public class PersonaRepositoryImpl implements PersonaRepository{
     @Override
     public Optional<Persona> update(Persona persona) {
         logger.info("Actualizando personaje con el id:" + persona.getId());
-        PersonajeEntity entityToUpdate = PersonajeMapper.toEntity((Pirata) persona);
+        var fecha = LocalDateTime.now();
+        persona.setUpdateUp(fecha);
+        PersonajeEntity entityToUpdate = PersonajeMapper.toEntity(persona);
+
         int updateRows = personajeDao.update(entityToUpdate);
         return updateRows > 0 ? Optional.of(persona) : Optional.empty();
     }

@@ -18,6 +18,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.List;
 
 public class StorageImpl implements  Storage{
@@ -57,10 +58,10 @@ public class StorageImpl implements  Storage{
                         boolean haki = Boolean.parseBoolean(parts[3]);
                         boolean activo = Boolean.parseBoolean(parts[5].trim());
                         boolean vivo = Boolean.parseBoolean(parts[4].trim());
-                        LocalDate createUp = LocalDate.parse(parts[6]);
-                        LocalDate updateUp = LocalDate.parse(parts[7]);
-                        Persona.Tipo tipo = Persona.Tipo.valueOf(parts[8].toUpperCase());
-                        double recompensa = Double.parseDouble(parts[9]);
+                        LocalDateTime createUp = LocalDateTime.parse(parts[6]);
+                        LocalDateTime updateUp = LocalDateTime.parse(parts[7]);
+                        Persona.Tipo tipo = Persona.Tipo.valueOf(parts[8].trim().toUpperCase());
+                        Long recompensa = Long.parseLong(parts[9].trim());
                         String tripulacion = parts[11];
                                 if (tipo == Persona.Tipo.PIRATA) {
                                     return Pirata.builder()
@@ -72,15 +73,14 @@ public class StorageImpl implements  Storage{
                                             .vivo(vivo)
                                             .createUp(createUp)
                                             .updateUp(updateUp)
-                                            .recompensa((int) recompensa)
+                                            .tipo(tipo)
+                                            .recompensa(recompensa)
                                             .tripulacion(tripulacion)
                                             .build();
                                 }
 
                                 if (tipo == Persona.Tipo.MARINE) {
-                                    Marine.Rango rango =
-                                            Marina.Rango.valueOf(parts[10].trim().toUpperCase());
-
+                                    Marine.Rango rango = Marine.Rango.valueOf(parts[10].trim().toUpperCase());
                                     return Marina.builder()
                                             .id(id)
                                             .nombre(nombre)
@@ -90,7 +90,8 @@ public class StorageImpl implements  Storage{
                                             .vivo(vivo)
                                             .createUp(createUp)
                                             .updateUp(updateUp)
-                                            .recompensa((int) recompensa)
+                                            .tipo(tipo)
+                                            .recompensa(recompensa)
                                             .rango(rango)
                                             .build();
                                 }
@@ -135,5 +136,6 @@ public class StorageImpl implements  Storage{
         } catch (IOException e) {
             throw new PersonajeException.StorageException("Error al escribir el archivo " + e.getMessage());
         }
+
     }
 }
